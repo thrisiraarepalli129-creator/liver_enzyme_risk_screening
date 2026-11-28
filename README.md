@@ -54,3 +54,6 @@ How to Run
 try the liver enzyme risk screening explorer here:
 https://liverenzymeriskscreening-oqkhzqclt8u6ynqmsqp7mn.streamlit.app/
 
+we also have the screenshots of dashboard, biomarkeranalysis,model evaluation.
+
+
