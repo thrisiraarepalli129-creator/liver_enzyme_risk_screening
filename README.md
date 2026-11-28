@@ -51,4 +51,6 @@ How to Run
 
 3. Upload a supported CSV or Excel dataset.
 
+try the liver enzyme risk screening explorer here:
+https://liverenzymeriskscreening-oqkhzqclt8u6ynqmsqp7mn.streamlit.app/
 
