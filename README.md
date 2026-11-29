@@ -32,14 +32,14 @@ Technologies Used
 Project Structure
 
 Liver_enzyme_risk_screening/
-├── app/
-│   └── main.py
-├── data/
-├── models/
-│   ├── naive_bayes.pkl
-│   └── logistic_regression.pkl
-├── requirements.txt
-└── README.md
+--> app
+     - main.py
+--> data
+-->models
+    -naive_bayes.pkl
+    -logistic_regression.pkl
+--> requirements.txt
+--> README.md
 
 How to Run
 
